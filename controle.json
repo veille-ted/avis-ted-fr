@@ -1,36 +1,36 @@
 {
- "jour": "2026-11-30",
- "majLe": "2026-11-30T16:34:01.537Z",
+ "jour": "2026-12-01",
+ "majLe": "2026-12-01T23:27:35.840Z",
  "verifications": [
   {
    "source": "BOAMP",
    "nom": "à jour",
    "ok": true,
-   "detail": "dernière parution du 2026-11-30"
+   "detail": "dernière parution du 2026-12-01"
   },
   {
    "source": "BOAMP",
    "nom": "volume",
    "ok": true,
-   "detail": "5109 avis de marché ouverts en France"
+   "detail": "4794 avis de marché ouverts en France"
   },
   {
    "source": "BOAMP",
    "nom": "export complet",
    "ok": true,
-   "detail": "1647 reçus sur 1647 annoncés"
+   "detail": "1595 reçus sur 1595 annoncés"
   },
   {
    "source": "TED",
    "nom": "fichier du jour",
    "ok": true,
-   "detail": "5043 avis, fichier du 2026-11-30"
+   "detail": "4746 avis, fichier du 2026-12-01"
   },
   {
    "source": "DECP",
    "nom": "à jour",
    "ok": true,
-   "detail": "mise à jour du 2026-11-30"
+   "detail": "mise à jour du 2026-12-01"
   }
  ]
 }
